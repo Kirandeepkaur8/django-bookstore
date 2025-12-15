@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Bookstore</title>
+</head>
+<body>
+<nav>
+<a href="/">Home</a>
+
+
+{% if user.is_authenticated %}
+<a href="/add/">Add Book</a>
+<a href="/logout/">Logout</a>
+{% else %}
+<a href="/login/">Login</a>
+<a href="/register/">Register</a>
+{% endif %}
+<a href="/api/">APIs</a>
+</nav>
+<hr>
+{% block content %}{% endblock %}
+</body>
+</html>
